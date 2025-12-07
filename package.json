@@ -1,6 +1,7 @@
 {
   "name": "project-template",
   "version": "1.0.0",
+    "homepage": "https://Tanjushkin-Bondarenko.github.io/BestShop/",
   "description": "Capstone Project Template ",
   "repository": {
     "type": "git",
@@ -29,7 +30,8 @@
     "postcss-scss": "^4.0.9",
     "stylelint": "^16.25.0",
     "stylelint-config-standard": "^39.0.1",
-    "stylelint-scss": "^6.12.1"
+    "stylelint-scss": "^6.12.1",
+    "vite": "^7.2.6"
   },
   "dependencies": {
     "concurrently": "^9.2.1"
